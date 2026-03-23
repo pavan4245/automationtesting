@@ -23,4 +23,8 @@ public void eletobeinvisible(WebElement ele) {
 	WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(100)) ;
 	wait.until(ExpectedConditions.invisibilityOf(ele));
 }
+public void eletobeclickable(WebElement ele) {
+	WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(100)) ;
+	wait.until(ExpectedConditions.elementToBeClickable(ele));
+}
 }
